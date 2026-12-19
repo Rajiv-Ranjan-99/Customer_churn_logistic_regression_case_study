@@ -1,5 +1,6 @@
 # Telecom Customer Churn Prediction | Binary Logistic Regression with statsmodels
 
+![Python](https://img.shields.io/badge/Python-3.9%2B-blue)
 ![statsmodels](https://img.shields.io/badge/Model-statsmodels%20Logit-informational)
 ![Status](https://img.shields.io/badge/Status-Complete-brightgreen)
 
@@ -53,17 +54,14 @@ All effects are *holding the other variables constant*. Odds ratio below 1 means
 
 | Insight | Action |
 |---|---|
-| Month-to-month customers churn at ~38% vs ~4% on two-year contracts | Offer discounts or perks to move customers to 1 or 2-year plans |
+| A two-year contract cuts churn odds by ~88% | Offer discounts or perks to move customers to 1 or 2-year plans |
 | Tech support cuts churn odds by ~48% | Bundle a free tech-support trial, especially for fiber customers |
 | Auto-pay cuts churn odds by ~38% | Give a small bill credit for enrolling in auto-pay |
-| Each support call raises odds by ~30% | Trigger a proactive follow-up after 3 or more calls in 90 days |
+| Each support call raises odds by ~30% | Trigger a proactive follow-up after repeated calls (e.g. 3 or more in 90 days) |
 | Fiber customers have ~58% higher odds | Investigate fiber service quality and pricing |
 | Top 30% highest-risk customers hold ~62% of churners | Focus retention campaigns on this segment first |
 
 ## Visual Highlights
-
-**Exploratory analysis**
-![EDA](images/eda_overview.png)
 
 **Model performance on unseen data**
 ![Performance](images/model_performance.png)
@@ -74,14 +72,13 @@ All effects are *holding the other variables constant*. Odds ratio below 1 means
 ## Approach
 
 1. **Data quality checks**: missing values, duplicates, target balance
-2. **EDA**: churn rate by contract, internet service, tenure and support calls
-3. **Preparation**: avoided the dummy-variable trap, one-hot encoded categoricals with explicit reference groups, stratified 80/20 train/test split
-4. **Assumption checks**: events per variable and Variance Inflation Factor (VIF) for multicollinearity
-5. **Modelling with statsmodels `Logit`**: fitted a full model, found `senior_citizen` insignificant (p = 0.99), removed it, and confirmed with a **likelihood-ratio test** and **AIC/BIC** that the simpler model is just as good
-6. **Interpretation**: odds ratios with 95% confidence intervals
-7. **Evaluation**: ROC-AUC, confusion matrix, and a classification threshold tuned on the *training* data (to avoid test-set leakage) because the classes are imbalanced
-8. **Business impact**: decile and cumulative-gains analysis to show how many churners a retention campaign reaches
-9. **Scoring**: example of using the model on new customers
+2. **Preparation**: avoided the dummy-variable trap, one-hot encoded categoricals with explicit reference groups, stratified 80/20 train/test split
+3. **Assumption checks**: events per variable and Variance Inflation Factor (VIF) for multicollinearity
+4. **Modelling with statsmodels `Logit`**: fitted a full model, found `senior_citizen` insignificant (p = 0.99), removed it, and confirmed with a **likelihood-ratio test** and **AIC/BIC** that the simpler model is just as good
+5. **Interpretation**: odds ratios with 95% confidence intervals
+6. **Evaluation**: ROC-AUC, confusion matrix, and a classification threshold tuned on the *training* data (to avoid test-set leakage) because the classes are imbalanced
+7. **Business impact**: decile and cumulative-gains analysis to show how many churners a retention campaign reaches
+8. **Scoring**: example of using the model on new customers
 
 **Why logistic regression with statsmodels?** Unlike black-box models, it is fully explainable, and statsmodels provides the statistical inference (p-values, confidence intervals, likelihood tests) that scikit-learn does not. This is what you need when stakeholders ask *"why does the model say that?"*.
 
@@ -153,5 +150,5 @@ Binary logistic regression (statsmodels) | Odds-ratio interpretation | Multicoll
 
 ## Author
 
-**[RAJIV RANJAN]**
-[LinkedIn](https://www.linkedin.com/in/rajiv-ranjan99/)
+**[Your Name]**
+[LinkedIn](https://www.linkedin.com/in/[your-profile]) | [GitHub](https://github.com/[your-username])
