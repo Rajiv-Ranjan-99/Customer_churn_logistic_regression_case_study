@@ -154,5 +154,5 @@ Binary logistic regression (statsmodels) | Odds-ratio interpretation | Multicoll
 
 ## Author
 
-**[Your Name]**
-[LinkedIn](https://www.linkedin.com/in/[your-profile]) | [GitHub](https://github.com/[your-username])
+**[RAJIV RANJAN]**
+[LinkedIn](https://www.linkedin.com/in/rajiv-ranjan99/)
