@@ -1,6 +1,5 @@
 # Telecom Customer Churn Prediction | Binary Logistic Regression with statsmodels
 
-![Python](https://img.shields.io/badge/Python-3.9%2B-blue)
 ![statsmodels](https://img.shields.io/badge/Model-statsmodels%20Logit-informational)
 ![Status](https://img.shields.io/badge/Status-Complete-brightgreen)
 
