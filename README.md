@@ -1,6 +1,5 @@
 # Telecom Customer Churn Prediction | Binary Logistic Regression with statsmodels
 
-![Python](https://img.shields.io/badge/Python-3.9%2B-blue)
 ![statsmodels](https://img.shields.io/badge/Model-statsmodels%20Logit-informational)
 ![Status](https://img.shields.io/badge/Status-Complete-brightgreen)
 
@@ -150,5 +149,5 @@ Binary logistic regression (statsmodels) | Odds-ratio interpretation | Multicoll
 
 ## Author
 
-**[Your Name]**
-[LinkedIn](https://www.linkedin.com/in/[your-profile]) | [GitHub](https://github.com/[your-username])
+RAJIV RANJAN
+[LinkedIn](https://www.linkedin.com/in/rajiv-ranjan99/)
